@@ -51,13 +51,13 @@ export const GlazingCalculatorSimple: React.FC = () => {
   const selectedTemplateInfo = templates.find(t => t.id === selectedTemplate);
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-blue-50 to-indigo-100 p-4">
+    <div className="min-h-screen bg-gray-50 p-4">
       <div className="max-w-7xl mx-auto">
         {/* Header */}
         <div className="text-center mb-8">
           <div className="flex justify-center items-center gap-3 mb-4">
             <Calculator className="w-10 h-10 text-blue-600" />
-            <h1 className="text-4xl font-bold bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">
+            <h1 className="text-4xl font-bold text-gray-900">
               ISO 15099 Glazing Calculator
             </h1>
           </div>
@@ -180,7 +180,7 @@ export const GlazingCalculatorSimple: React.FC = () => {
               </div>
               
               <div className="grid md:grid-cols-2 gap-6">
-                <div className="text-center p-6 bg-gradient-to-br from-blue-50 to-blue-100 rounded-xl">
+                <div className="text-center p-6 bg-blue-50 border border-blue-200 rounded-xl">
                   <div className="text-3xl font-bold text-blue-600 mb-2">
                     {formatNumber(mockResults.uValue)}
                   </div>
@@ -190,7 +190,7 @@ export const GlazingCalculatorSimple: React.FC = () => {
                     Lower is better for energy efficiency
                   </div>
                 </div>
-                <div className="text-center p-6 bg-gradient-to-br from-green-50 to-green-100 rounded-xl">
+                <div className="text-center p-6 bg-green-50 border border-green-200 rounded-xl">
                   <div className="text-3xl font-bold text-green-600 mb-2">
                     {formatNumber(1 / mockResults.uValue)}
                   </div>
@@ -211,21 +211,21 @@ export const GlazingCalculatorSimple: React.FC = () => {
               </div>
               
               <div className="grid md:grid-cols-3 gap-4">
-                <div className="text-center p-4 bg-gradient-to-br from-orange-50 to-orange-100 rounded-xl">
+                <div className="text-center p-4 bg-orange-50 border border-orange-200 rounded-xl">
                   <div className="text-2xl font-bold text-orange-600 mb-2">
                     {formatNumber(mockResults.gValue, 3)}
                   </div>
                   <div className="text-sm text-gray-600 mb-1">G-Value</div>
                   <div className="text-xs text-gray-500">Solar Heat Gain Coefficient</div>
                 </div>
-                <div className="text-center p-4 bg-gradient-to-br from-purple-50 to-purple-100 rounded-xl">
+                <div className="text-center p-4 bg-purple-50 border border-purple-200 rounded-xl">
                   <div className="text-2xl font-bold text-purple-600 mb-2">
                     {formatNumber(mockResults.ltValue, 3)}
                   </div>
                   <div className="text-sm text-gray-600 mb-1">LT</div>
                   <div className="text-xs text-gray-500">Light Transmittance</div>
                 </div>
-                <div className="text-center p-4 bg-gradient-to-br from-indigo-50 to-indigo-100 rounded-xl">
+                <div className="text-center p-4 bg-indigo-50 border border-indigo-200 rounded-xl">
                   <div className="text-2xl font-bold text-indigo-600 mb-2">
                     {formatNumber(mockResults.totalHeatGain)}
                   </div>
